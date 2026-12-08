@@ -1,0 +1,10 @@
+const ROLES = Object.freeze({
+    SUPER_ADMIN: "SUPER_ADMIN",
+    HR_ADMIN: "HR_ADMIN",
+    MANAGER: "MANAGER",
+    EMPLOYEE: "EMPLOYEE",
+    REVIEWER: "REVIEWER",
+    MANAGEMENT: "MANAGEMENT"
+});
+
+module.exports = ROLES;
