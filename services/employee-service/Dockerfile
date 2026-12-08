@@ -11,6 +11,4 @@ COPY src ./src
 
 ENV NODE_ENV=production
 
-EXPOSE 4001
-
 CMD ["npm", "start"]
